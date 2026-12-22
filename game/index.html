@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Coral Coast Kart Cup</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    background: #1b1740;
+    overflow: hidden;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  #stage {
+    position: fixed;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background:
+      radial-gradient(1200px 600px at 72% 18%, rgba(255, 179, 107, 0.35), rgba(255, 179, 107, 0) 60%),
+      linear-gradient(180deg, #2b2a6e 0%, #7a3d8f 46%, #e2607a 78%, #ffb36b 100%);
+  }
+  canvas#game {
+    width: min(100vw, calc(100vh * 16 / 9));
+    height: min(100vh, calc(100vw * 9 / 16));
+    display: block;
+    border-radius: 10px;
+    box-shadow: 0 24px 80px rgba(8, 6, 28, 0.65);
+    cursor: pointer;
+    touch-action: none;
+    user-select: none;
+    -webkit-user-select: none;
+  }
+</style>
+</head>
+<body>
+<div id="stage">
+  <canvas id="game" width="1280" height="720" aria-label="Coral Coast Kart Cup racing game"></canvas>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
